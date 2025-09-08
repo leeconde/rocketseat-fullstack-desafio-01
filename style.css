@@ -1,5 +1,6 @@
 :root {
   font-family: 'Open Sans';
+  width: 1300px;
 }
 
 #page{
@@ -69,6 +70,31 @@ p.texto-final {
 
 #terceiro-destino{
   margin-top: 48px;
+}
+
+.lista {
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+ul li:nth-child(1) {
+  color: #591B98; 
+}
+
+ul li:nth-child(2) {
+  color: #E5245E; 
+}
+
+ul li:nth-child(3) {
+  color: #E95E10; 
+}
+
+ul li.item-unico {
+  color: #0C51A7; 
+}
+
+ul li {
+  font-weight: bold;
 }
 
 .divider {
